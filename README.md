@@ -1,0 +1,1 @@
+# Ca-aPalavrasQu-mico1-S-rie
