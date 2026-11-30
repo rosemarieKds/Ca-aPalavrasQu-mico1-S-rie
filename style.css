@@ -1,0 +1,21 @@
+ .stats {
+        gap: 8px;
+    }
+
+    .stat-card {
+        padding: 12px 6px;
+    }
+
+    .stat-card strong {
+        font-size: 18px;
+    }
+
+    .grid {
+        gap: 1px;
+    }
+
+    .cell {
+        border-radius: 2px;
+        font-size: 8px;
+    }
+}

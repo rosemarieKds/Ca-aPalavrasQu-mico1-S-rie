@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caça-Palavras Químico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-content">
+            <span class="tag">1º ENSINO MÉDIO</span>
+            <h1>QUÍMICA & TECNOCIÊNCIA</h1>
+            <p>Desafio: A ciência escondida na matéria</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="intro">
+            <h2>Investigação Científica</h2>
+            <p>
+                Localize os conceitos científicos escondidos na matriz.
+                As palavras podem aparecer em qualquer direção:
+                horizontal, vertical, diagonal ou invertidas.
+            </p>
+            <p>
+                Ao concluir a busca, você deverá responder a desafios
+                conceituais relacionados à Química e à Tecnociência.
+            </p>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <span>Encontradas</span>
+                <strong id="foundCount">0 / 20</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>Pontuação</span>
+                <strong id="score">0</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>Tempo</span>
+                <strong id="timer">00:00</strong>
+            </div>
+        </section>
+
+        <section class="game-layout">
+
+            <div class="board-container">
+                <div class="board-header">
+                    <h2>Matriz de investigação</h2>
+                    <button id="restartBtn">Reiniciar</button>
+                </div>
+
+                <div id="grid" class="grid" aria-label="Matriz de caça-palavras"></div>
+
+                <p class="hint">
+                    Selecione as letras consecutivamente para formar uma palavra.
+                    Clique ou arraste. As palavras podem estar invertidas.
+                </p>
+            </div>
+
+            <aside class="word-panel">
+                <h2>Vocabulário científico</h2>
+                <p>Localize os 20 conceitos.</p>
+                <ul id="wordList"></ul>
+            </aside>
+
+        </section>
+
+        <section id="quizSection" class="quiz-section hidden">
+            <h2>Desafio de interpretação científica</h2>
+            <p>
+                Você encontrou todos os conceitos. Agora, use seus conhecimentos
+                para analisar situações relacionadas à ciência e à tecnologia.
+            </p>
+
+            <div id="quizContainer"></div>
+
+            <button id="submitQuiz">Finalizar desafio</button>
+        </section>
+
+        <section id="resultSection" class="result-section hidden">
+            <h2>Resultado da investigação</h2>
+            <div id="resultContent"></div>
+            <button id="newGameBtn">Novo desafio</button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Química • Química e Tecnociência • Investigação Científica</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
