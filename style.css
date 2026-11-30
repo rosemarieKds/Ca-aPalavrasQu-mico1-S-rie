@@ -1,21 +1,194 @@
- .stats {
-        gap: 8px;
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: #f1f5f9;
+}
+
+header {
+    text-align: center;
+    padding: 30px 15px;
+    background: #172c45;
+    border-bottom: 2px solid #38bdf8;
+}
+
+header h1 {
+    margin-bottom: 10px;
+    color: #38bdf8;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #cbd5e1;
+}
+
+main {
+    max-width: 1400px;
+    margin: auto;
+    padding: 20px;
+}
+
+.instructions {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.instructions h2 {
+    color: #38bdf8;
+}
+
+.instructions p {
+    line-height: 1.6;
+}
+
+.information {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.box {
+    flex: 1;
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.box span {
+    display: block;
+    color: #94a3b8;
+    margin-bottom: 8px;
+}
+
+.box strong {
+    font-size: 24px;
+    color: #38bdf8;
+}
+
+.game {
+    display: grid;
+    grid-template-columns: 1fr 280px;
+    gap: 20px;
+    align-items: start;
+}
+
+.board-container {
+    overflow-x: auto;
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+#grid {
+    display: grid;
+    grid-template-columns: repeat(25, minmax(24px, 1fr));
+    width: 100%;
+    min-width: 650px;
+    gap: 2px;
+}
+
+.cell {
+    aspect-ratio: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #334155;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 3px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.cell:hover {
+    background: #475569;
+}
+
+.cell.start {
+    background: #f59e0b;
+    color: #111827;
+}
+
+.cell.found {
+    background: #15803d;
+    color: white;
+}
+
+.words-container {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.words-container h2 {
+    color: #38bdf8;
+}
+
+#words {
+    padding-left: 20px;
+    list-style: none;
+}
+
+#words li {
+    margin: 10px 0;
+    padding: 8px;
+    background: #334155;
+    border-radius: 5px;
+    letter-spacing: 1px;
+    font-size: 14px;
+}
+
+#words li.found {
+    text-decoration: line-through;
+    color: #86efac;
+    background: #14532d;
+}
+
+button {
+    margin-top: 20px;
+    padding: 14px 25px;
+    border: none;
+    background: #38bdf8;
+    color: #0f172a;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #7dd3fc;
+}
+
+#message {
+    color: #86efac;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+@media(max-width: 950px) {
+    .game {
+        grid-template-columns: 1fr;
     }
 
-    .stat-card {
-        padding: 12px 6px;
+    .words-container {
+        order: 2;
+    }
+}
+
+@media(max-width: 600px) {
+    main {
+        padding: 10px;
     }
 
-    .stat-card strong {
-        font-size: 18px;
-    }
-
-    .grid {
-        gap: 1px;
-    }
-
-    .cell {
-        border-radius: 2px;
-        font-size: 8px;
+    #grid {
+        min-width: 650px;
     }
 }
